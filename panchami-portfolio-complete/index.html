@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panchami Mestha - Frontend Developer portfolio">
+  <title>Panchami Mestha | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="circuit-pattern"></div>
+
+  <header class="header">
+    <a class="logo" href="#home">Panchami Mestha</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <aside class="side-dots" aria-label="Section navigation">
+    <a href="#home" class="active" aria-label="Home"></a>
+    <a href="#about" aria-label="About"></a>
+    <a href="#skills" aria-label="Skills"></a>
+    <a href="#projects" aria-label="Projects"></a>
+    <a href="#contact" aria-label="Contact"></a>
+  </aside>
+
+  <main>
+    <!-- CHAPTER 1: HOME -->
+    <section id="home" class="hero section">
+      <div class="portrait-ring">
+        <div class="portrait">
+          <img src="assets/profile.jpg" alt="Panchami Mestha"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <span class="photo-placeholder">PM</span>
+        </div>
+      </div>
+      <p class="eyebrow">HELLO, I'M</p>
+      <h1>Panchami <span>Mestha</span></h1>
+      <p class="role">FRONTEND DEVELOPER</p>
+      <p class="hero-description">
+        I build responsive, user-friendly websites and turn creative
+        ideas into meaningful digital experiences.
+      </p>
+      <a class="primary-btn" href="#about">Enter the story <span>↓</span></a>
+      <p class="chapter-label">CHAPTER 01 / 05</p>
+      <h3 class="chapter-title">Dawn</h3>
+      <p class="chapter-subtitle">First lines of code</p>
+      <div class="social-dock">
+        <a href="mailto:your-email@example.com" aria-label="Email">✉</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+        <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+      </div>
+    </section>
+
+    <!-- CHAPTER 2: ABOUT, EDUCATION AND MILESTONES -->
+    <section id="about" class="section content-section">
+      <div class="section-heading">
+        <p class="chapter-kicker">CHAPTER 02</p>
+        <h2>The <span>Journey</span></h2>
+        <p class="section-lead">My education, learning journey and the milestones that keep me moving forward.</p>
+      </div>
+
+      <div class="about-intro glass-card">
+        <h3>A little about me</h3>
+        <p>
+          I am Panchami Mestha, an Information Science and Engineering student
+          at Canara Engineering College, Mangalore. I enjoy building responsive
+          web interfaces and creating simple, useful experiences for people.
+        </p>
+        <p>
+          I am developing my frontend skills through hands-on projects and
+          continuous learning.
+        </p>
+      </div>
+
+      <div class="education-block">
+        <h3 class="subsection-title">EDUCATION</h3>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">2023 – 2027</div>
+            <div class="timeline-card glass-card">
+              <span class="status-pill">DEGREE</span>
+              <h4>Bachelor of Engineering — Information Science &amp; Engineering</h4>
+              <p class="institution">Canara Engineering College</p>
+              <p class="location">⌖ Mangalore, Karnataka</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2020 – 2022</div>
+            <div class="timeline-card glass-card">
+              <h4>Pre-University — PCMC</h4>
+              <p class="institution">S V Pre-University College</p>
+              <p class="location">⌖ Gangolli, Karnataka</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2019 – 2020</div>
+            <div class="timeline-card glass-card">
+              <h4>SSLC</h4>
+              <p class="institution">Add your high school name</p>
+              <p class="location">⌖ Karnataka</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="stats-panel glass-card">
+        <div class="stat">
+          <strong>3+</strong>
+          <span>PROJECTS<br>BUILT</span>
+        </div>
+        <div class="stat">
+          <strong>3+</strong>
+          <span>AREAS OF<br>LEARNING</span>
+        </div>
+        <div class="stat">
+          <strong>10+</strong>
+          <span>CORE<br>TECHNOLOGIES</span>
+        </div>
+      </div>
+
+      <div class="chapter-footer">
+        <p class="chapter-label">CHAPTER 02 / 05</p>
+        <h3 class="chapter-title">The Journey</h3>
+        <p class="chapter-subtitle">Learn, grow, and make a meaningful impact.</p>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: SKILLS -->
+    <section id="skills" class="section content-section">
+      <div class="section-heading">
+        <p class="chapter-kicker">CHAPTER 03</p>
+        <h2>The <span>Craft</span></h2>
+        <p class="section-lead">Technologies and tools I use to bring ideas to life.</p>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="category-title">LANGUAGES</h3>
+        <div class="skill-grid">
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-js">JS</span>
+            <h4>JavaScript</h4>
+          </article>
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-c">C</span>
+            <h4>C</h4>
+          </article>
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-java">♨</span>
+            <h4>Java</h4>
+            <small>Basic knowledge</small>
+          </article>
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-sql">▤</span>
+            <h4>SQL (MySQL)</h4>
+          </article>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="category-title">FRONTEND</h3>
+        <div class="skill-grid">
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-react">⚛</span>
+            <h4>React.js</h4>
+            <small>Currently learning</small>
+          </article>
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-html">5</span>
+            <h4>HTML5</h4>
+          </article>
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-css">3</span>
+            <h4>CSS3</h4>
+          </article>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="category-title">DEVELOPER TOOLS</h3>
+        <div class="skill-grid">
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-vscode">〈/〉</span>
+            <h4>VS Code</h4>
+          </article>
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-git">⑂</span>
+            <h4>Git &amp; GitHub</h4>
+          </article>
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-vercel">▲</span>
+            <h4>Vercel</h4>
+          </article>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="category-title">DATABASE &amp; OTHER</h3>
+        <div class="skill-grid">
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-db">▤</span>
+            <h4>MySQL</h4>
+          </article>
+          <article class="skill-tile glass-card">
+            <span class="skill-logo logo-python">Py</span>
+            <h4>Python</h4>
+            <small>Basic knowledge</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: PROJECTS -->
+    <section id="projects" class="section content-section">
+      <div class="section-heading">
+        <p class="chapter-kicker">CHAPTER 04</p>
+        <h2>Selected <span>Works</span></h2>
+        <p class="section-lead">A selection of projects from my learning and development journey.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card glass-card">
+          <span class="project-number">01</span>
+          <p class="project-type">WEB DEVELOPMENT</p>
+          <h3>Student Management System</h3>
+          <p>A web application to add, view, edit, delete and search student records, with form validation and browser local storage.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card glass-card">
+          <span class="project-number">02</span>
+          <p class="project-type">RESPONSIVE WEB DESIGN</p>
+          <h3>Employee Directory</h3>
+          <p>A responsive employee directory interface designed to make employee information easy to browse.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a class="project-link" href="https://employee-directory-jet.vercel.app/" target="_blank" rel="noreferrer">View live project ↗</a>
+        </article>
+        <article class="project-card glass-card">
+          <span class="project-number">03</span>
+          <p class="project-type">MACHINE LEARNING</p>
+          <h3>Signature Forgery Detection</h3>
+          <p>An academic project using image processing and machine learning techniques to identify potentially forged signatures.</p>
+          <div class="tags"><span>Python</span><span>OpenCV</span><span>ML</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: CONTACT -->
+    <section id="contact" class="section content-section contact-section">
+      <div class="section-heading">
+        <p class="chapter-kicker">CHAPTER 05</p>
+        <h2>Let's <span>Connect</span></h2>
+        <p class="section-lead">Have an opportunity or a project in mind? I'd be happy to hear from you.</p>
+      </div>
+      <div class="contact-card glass-card">
+        <div class="contact-symbol">✦</div>
+        <h3>Ready to build something meaningful?</h3>
+        <p>I'm interested in frontend development opportunities and connecting with people who enjoy creating useful things for the web.</p>
+        <a class="primary-btn" href="mailto:your-email@example.com">Send me an email ↗</a>
+        <div class="contact-social">
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+      <footer>© <span id="year"></span> Panchami Mestha. All rights reserved.</footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
